@@ -1,0 +1,47 @@
+
+
+
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+"http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+
+<plist version="1.0">
+<dict>
+
+    <key>Label</key>
+    <string>com.movies.metadata.check</string>
+
+    <key>ProgramArguments</key>
+    <array>
+
+        <string>/Users/piyush/.nvm/versions/node/v20.20.2/bin/node</string>
+
+        <string>--loader</string>
+        <string>ts-node/esm</string>
+
+        <string>/Users/piyush/Documents/movie-streaming-app/backend/checkMissingMovies.ts</string>
+
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/piyush/Documents/movie-streaming-app/backend</string>
+
+    <!-- Run immediately after login -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Run every 24 hours -->
+    <key>StartInterval</key>
+    <integer>86400</integer>
+
+    <!-- Logs -->
+    <key>StandardOutPath</key>
+    <string>/tmp/movie-check.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/movie-check-error.log</string>
+
+</dict>
+</plist>
