@@ -1,8 +1,8 @@
-# 🎬 Movie Streaming App
+# 🎬 Video Streaming App
 
 Turn your laptop into a personal Netflix for your TV.
 
-This project allows you to stream movies stored on your laptop directly to any TV browser on the same Wi-Fi network.
+This project allows you to stream videos stored on your laptop directly to any TV browser on the same Wi-Fi network.
 
 No HDMI cables.
 No USB drives.
@@ -14,7 +14,7 @@ The project consists of:
 
 ### Backend
 
-* Serves movie files
+* Serves video files
 * Exposes streaming APIs
 * Runs on port `4000`
 
@@ -33,8 +33,8 @@ The project consists of:
 
 ### macOS Apps
 
-* Start Movie App
-* Stop Movie App
+* Start Video App
+* Stop Video App
 
 Launch the entire setup with one click.
 
@@ -43,15 +43,15 @@ Launch the entire setup with one click.
 # Project Structure
 
 ```text
-movie-streaming-app/
+video-streaming-app/
 │
 ├── backend/
 │
 ├── frontend/
 │
-├── start-movie-app.sh
+├── start-video-app.sh
 │
-├── stop-movie-app.sh
+├── stop-video-app.sh
 │
 └── README.md
 ```
@@ -82,8 +82,8 @@ yarn -v
 Clone:
 
 ```bash
-git clone https://github.com/piyushpatidar5/wifi-tv-movie-streamer
-cd movie-streaming-app
+git clone https://github.com/piyushpatidar5/wifi-tv-video-streamer
+cd video-streaming-app
 ```
 
 Install backend dependencies:
@@ -107,23 +107,23 @@ npm install
 Open:
 
 ```bash
-start-movie-app.sh
+start-video-app.sh
 ```
 
 Update the paths:
 
 ```bash
-BACKEND_DIR="/Users/your-user/path/movie-streaming-app/backend"
+BACKEND_DIR="/Users/your-user/path/video-streaming-app/backend"
 
-FRONTEND_DIR="/Users/your-user/path/movie-streaming-app/frontend"
+FRONTEND_DIR="/Users/your-user/path/video-streaming-app/frontend"
 ```
 
 Example:
 
 ```bash
-BACKEND_DIR="/Users/john/Documents/movie-streaming-app/backend"
+BACKEND_DIR="/Users/john/Documents/video-streaming-app/backend"
 
-FRONTEND_DIR="/Users/john/Documents/movie-streaming-app/frontend"
+FRONTEND_DIR="/Users/john/Documents/video-streaming-app/frontend"
 ```
 
 Save the file.
@@ -131,8 +131,8 @@ Save the file.
 Make executable:
 
 ```bash
-chmod +x start-movie-app.sh
-chmod +x stop-movie-app.sh
+chmod +x start-video-app.sh
+chmod +x stop-video-app.sh
 ```
 
 ---
@@ -142,7 +142,7 @@ chmod +x stop-movie-app.sh
 Start:
 
 ```bash
-./start-movie-app.sh
+./start-video-app.sh
 ```
 
 When startup completes, you'll see something like:
@@ -162,7 +162,7 @@ Requirements:
 # Stop the Application
 
 ```bash
-./stop-movie-app.sh
+./stop-video-app.sh
 ```
 
 ---
@@ -175,19 +175,19 @@ Requirements:
 4. Paste:
 
 ```bash
-/bin/bash /FULL/PATH/start-movie-app.sh
+/bin/bash /FULL/PATH/start-video-app.sh
 ```
 
 Example:
 
 ```bash
-/bin/bash /Users/john/Documents/movie-streaming-app/start-movie-app.sh
+/bin/bash /Users/john/Documents/video-streaming-app/start-video-app.sh
 ```
 
 5. Save as:
 
 ```text
-Start Movie App.app
+Start Video App.app
 ```
 
 ---
@@ -200,13 +200,13 @@ Start Movie App.app
 4. Paste:
 
 ```bash
-/bin/bash /FULL/PATH/stop-movie-app.sh
+/bin/bash /FULL/PATH/stop-video-app.sh
 ```
 
 5. Save as:
 
 ```text
-Stop Movie App.app
+Stop Video App.app
 ```
 
 ---
@@ -277,7 +277,7 @@ kill -9 <PID>
 or run:
 
 ```bash
-./stop-movie-app.sh
+./stop-video-app.sh
 ```
 
 ---
@@ -289,13 +289,13 @@ Use full absolute paths.
 Incorrect:
 
 ```bash
-~/movie-streaming-app/start-movie-app.sh
+~/video-streaming-app/start-video-app.sh
 ```
 
 Correct:
 
 ```bash
-/Users/your-user/movie-streaming-app/start-movie-app.sh
+/Users/your-user/video-streaming-app/start-video-app.sh
 ```
 
 ---
@@ -305,8 +305,8 @@ Correct:
 Run:
 
 ```bash
-chmod +x start-movie-app.sh
-chmod +x stop-movie-app.sh
+chmod +x start-video-app.sh
+chmod +x stop-video-app.sh
 ```
 
 ---
